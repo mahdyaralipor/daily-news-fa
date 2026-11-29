@@ -6,19 +6,19 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [جمعه ۲۷ نوامبر ۲۰۲۶ (۶ آذر ۱۴۰۵)](2026-11-27.md)
+### [شنبه ۲۸ نوامبر ۲۰۲۶ (۷ آذر ۱۴۰۵)](2026-11-28.md)
 
-![تصویر مرتبط با خبر اصلی روز: ایران و اسرائیل](images/2026-11-27-Iran-Israel-proxy-conflict.png)
+![تصویر مرتبط با خبر اصلی روز: اخبار جهانی](images/2026-11-28-52-cultural-sites-thread.png)
 
-*تصویر مرتبط از ویکی‌مدیا — عکس: Yerevantsi، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Iran%E2%80%93Israel_proxy_conflict.png)، مجوز CC BY-SA 4.0*
+*تصویر مرتبط از ویکی‌مدیا — عکس: @realDonaldTrump، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:52_cultural_sites_thread.png)، مجوز Public domain*
 
-ایران و اسرائیل • بروز بیماری ابولا • کره شمالی و سلاح‌های هسته‌ای • در یک نگاه • از جوامع فنی (V2EX)
+اخبار جهانی • اخبار فناوری • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [جمعه ۲۷ نوامبر ۲۰۲۶](dev-ai-2026-11-27.md)
+### [شنبه ۲۸ نوامبر ۲۰۲۶](dev-ai-2026-11-28.md)
 
-AMD-specific fork of llama.cpp • Rvoip: VoIP stack in Rust • Largest 2D Chart library in the world using BUI: BlenderUI • AI made self-hosting fun again
+Google's DeepCrossAttention • Prospero • GPT 6.2 Astra • SpaceX
 
 ## ساختار
 
@@ -29,6 +29,9 @@ AMD-specific fork of llama.cpp • Rvoip: VoIP stack in Rust • Largest 2D Char
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — نوامبر ۲۰۲۶
+
+- [2026-11-28](2026-11-28.md) — اخبار جهانی؛ اخبار فناوری…
+- [dev-ai-2026-11-28](dev-ai-2026-11-28.md) — برنامه‌نویسی و هوش مصنوعی: Google's DeepCrossAttention، Prospero، GPT 6.2 Astra
 
 - [2026-11-27](2026-11-27.md) — ایران و اسرائیل؛ بروز بیماری ابولا…
 - [dev-ai-2026-11-27](dev-ai-2026-11-27.md) — برنامه‌نویسی و هوش مصنوعی: AMD-specific fork of llama.cpp، Rvoip: VoIP stack in Rust، Largest 2D Chart library in the world using BUI: BlenderUI
