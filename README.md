@@ -6,19 +6,19 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [شنبه ۲۸ نوامبر ۲۰۲۶ (۷ آذر ۱۴۰۵)](2026-11-28.md)
+### [یکشنبه ۲۹ نوامبر ۲۰۲۶ (۸ آذر ۱۴۰۵)](2026-11-29.md)
 
-![تصویر مرتبط با خبر اصلی روز: اخبار جهانی](images/2026-11-28-52-cultural-sites-thread.png)
+![تصویر مرتبط با خبر اصلی روز: رکورد جدید ریال ایران](images/2026-11-29-PIIGS-Mk-4-map.png)
 
-*تصویر مرتبط از ویکی‌مدیا — عکس: @realDonaldTrump، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:52_cultural_sites_thread.png)، مجوز Public domain*
+*تصویر مرتبط از ویکی‌مدیا — عکس: The original uploader was Snow storm in Eastern Asia at Engl، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:PIIGS_Mk_4_map.png)، مجوز CC BY 3.0*
 
-اخبار جهانی • اخبار فناوری • در یک نگاه • از جوامع فنی (V2EX)
+رکورد جدید ریال ایران • وضعیت بحرانی در ایران • گرسنگی جهانی • همه‌پرسی در تایوان • سیل در پرو و اکوادور • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [شنبه ۲۸ نوامبر ۲۰۲۶](dev-ai-2026-11-28.md)
+### [یکشنبه ۲۹ نوامبر ۲۰۲۶](dev-ai-2026-11-29.md)
 
-Google's DeepCrossAttention • Prospero • GPT 6.2 Astra • SpaceX
+PocketBase • Peat • Venndetta • Archive95
 
 ## ساختار
 
@@ -29,6 +29,9 @@ Google's DeepCrossAttention • Prospero • GPT 6.2 Astra • SpaceX
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — نوامبر ۲۰۲۶
+
+- [2026-11-29](2026-11-29.md) — رکورد جدید ریال ایران؛ وضعیت بحرانی در ایران…
+- [dev-ai-2026-11-29](dev-ai-2026-11-29.md) — برنامه‌نویسی و هوش مصنوعی: PocketBase، Peat، Venndetta
 
 - [2026-11-28](2026-11-28.md) — اخبار جهانی؛ اخبار فناوری…
 - [dev-ai-2026-11-28](dev-ai-2026-11-28.md) — برنامه‌نویسی و هوش مصنوعی: Google's DeepCrossAttention، Prospero، GPT 6.2 Astra
