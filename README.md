@@ -6,19 +6,19 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [دوشنبه ۳۰ نوامبر ۲۰۲۶ (۹ آذر ۱۴۰۵)](archive/2026-11/2026-11-30.md)
+### [سه‌شنبه ۱ دسامبر ۲۰۲۶ (۱۰ آذر ۱۴۰۵)](2026-12-01.md)
 
-![تصویر مرتبط با خبر اصلی روز: تعطیلی تنگه هرمز](images/2026-11-30-120812-N-XO436-025-USS-Porter-after-coll.jpg)
+![تصویر مرتبط با خبر اصلی روز: ایالات متحده ایران را در تنگه هرمز هدف قرار داد](images/2026-12-01-52-cultural-sites-thread.png)
 
-*تصویر مرتبط از ویکی‌مدیا — عکس: U.S. Navy photo by Mass Communication Specialist 3rd Class J، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:120812-N-XO436-025_USS_Porter_after_collision.jpg)، مجوز Public domain*
+*تصویر مرتبط از ویکی‌مدیا — عکس: @realDonaldTrump، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:52_cultural_sites_thread.png)، مجوز Public domain*
 
-تعطیلی تنگه هرمز • اوپک و تولید نفت • همه‌گیری ابولا • انرژی هسته‌ای در تایوان • در یک نگاه • از جوامع فنی (V2EX)
+ایالات متحده ایران را در تنگه هرمز هدف قرار داد • در یک نگاه • از جوامع فنی (V2EX) • اخبار فناوری
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [دوشنبه ۳۰ نوامبر ۲۰۲۶](archive/2026-11/dev-ai-2026-11-30.md)
+### [سه‌شنبه ۱ دسامبر ۲۰۲۶](dev-ai-2026-12-01.md)
 
-TrojanMaxxing • Anthropic • Post-quantum encryption • Nvidia
+Galactic quasi-polynomial quantum algorithms • Homomorphic encrypted Llama 3.1 8B • CrowdGPT • Google
 
 ## ساختار
 
@@ -29,6 +29,9 @@ TrojanMaxxing • Anthropic • Post-quantum encryption • Nvidia
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-01](2026-12-01.md) — ایالات متحده ایران را در تنگه هرمز هدف قرار داد؛ در یک نگاه…
+- [dev-ai-2026-12-01](dev-ai-2026-12-01.md) — برنامه‌نویسی و هوش مصنوعی: Galactic quasi-polynomial quantum algorithms، Homomorphic encrypted Llama 3.1 8B، CrowdGPT
 
 - [2026-11-30](archive/2026-11/2026-11-30.md) — تعطیلی تنگه هرمز؛ اوپک و تولید نفت…
 - [dev-ai-2026-11-30](archive/2026-11/dev-ai-2026-11-30.md) — برنامه‌نویسی و هوش مصنوعی: TrojanMaxxing، Anthropic، Post-quantum encryption
