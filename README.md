@@ -6,19 +6,19 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [سه‌شنبه ۱ دسامبر ۲۰۲۶ (۱۰ آذر ۱۴۰۵)](2026-12-01.md)
+### [چهارشنبه ۲ دسامبر ۲۰۲۶ (۱۱ آذر ۱۴۰۵)](2026-12-02.md)
 
-![تصویر مرتبط با خبر اصلی روز: ایالات متحده ایران را در تنگه هرمز هدف قرار داد](images/2026-12-01-52-cultural-sites-thread.png)
+![تصویر مرتبط با خبر اصلی روز: ایران حملات خود به تنگهٔ هرمز را گسترش می‌دهد](images/2026-12-02-Khalig-fars-Persian-Gulf-05.jpg)
 
-*تصویر مرتبط از ویکی‌مدیا — عکس: @realDonaldTrump، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:52_cultural_sites_thread.png)، مجوز Public domain*
+*تصویر مرتبط از ویکی‌مدیا — عکس: Mostafameraji، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Khalig-fars-Persian-Gulf_05.jpg)، مجوز CC BY-SA 4.0*
 
-ایالات متحده ایران را در تنگه هرمز هدف قرار داد • در یک نگاه • از جوامع فنی (V2EX) • اخبار فناوری
+ایران حملات خود به تنگهٔ هرمز را گسترش می‌دهد • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [سه‌شنبه ۱ دسامبر ۲۰۲۶](dev-ai-2026-12-01.md)
+### [چهارشنبه ۲ دسامبر ۲۰۲۶](dev-ai-2026-12-02.md)
 
-Galactic quasi-polynomial quantum algorithms • Homomorphic encrypted Llama 3.1 8B • CrowdGPT • Google
+Ty ۱.۰ • Amazon Ergo • Caveling-۲-Mini • CellGemma
 
 ## ساختار
 
@@ -29,6 +29,9 @@ Galactic quasi-polynomial quantum algorithms • Homomorphic encrypted Llama 3.1
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-02](2026-12-02.md) — ایران حملات خود به تنگهٔ هرمز را گسترش می‌دهد؛ در یک نگاه…
+- [dev-ai-2026-12-02](dev-ai-2026-12-02.md) — برنامه‌نویسی و هوش مصنوعی: Ty ۱.۰، Amazon Ergo، Caveling-۲-Mini
 
 - [2026-12-01](2026-12-01.md) — ایالات متحده ایران را در تنگه هرمز هدف قرار داد؛ در یک نگاه…
 - [dev-ai-2026-12-01](dev-ai-2026-12-01.md) — برنامه‌نویسی و هوش مصنوعی: Galactic quasi-polynomial quantum algorithms، Homomorphic encrypted Llama 3.1 8B، CrowdGPT
