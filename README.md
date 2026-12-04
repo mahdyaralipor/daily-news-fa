@@ -6,19 +6,19 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [چهارشنبه ۲ دسامبر ۲۰۲۶ (۱۱ آذر ۱۴۰۵)](2026-12-02.md)
+### [پنجشنبه ۳ دسامبر ۲۰۲۶ (۱۲ آذر ۱۴۰۵)](2026-12-03.md)
 
-![تصویر مرتبط با خبر اصلی روز: ایران حملات خود به تنگهٔ هرمز را گسترش می‌دهد](images/2026-12-02-Khalig-fars-Persian-Gulf-05.jpg)
+![تصویر مرتبط با خبر اصلی روز: ایران تهدید به حمله به تأسیسات نفتی منطقه‌ای کرد](images/2026-12-03-Ukraine-has-always-been-a-leader-in-peac.jpg)
 
-*تصویر مرتبط از ویکی‌مدیا — عکس: Mostafameraji، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Khalig-fars-Persian-Gulf_05.jpg)، مجوز CC BY-SA 4.0*
+*تصویر مرتبط از ویکی‌مدیا — عکس: President Of Ukraine from Україна، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Ukraine_has_always_been_a_leader_in_peacemaking_efforts;_if_Russia_wants_to_end_this_war,_let_it_prove_it_with_actions_-_speech_by_the_President_of_Ukraine_at_the_G20_Summit._(52501968305).jpg)، مجوز CC0*
 
-ایران حملات خود به تنگهٔ هرمز را گسترش می‌دهد • در یک نگاه • از جوامع فنی (V2EX)
+ایران تهدید به حمله به تأسیسات نفتی منطقه‌ای کرد • اخبار فناوری • از جوامع فنی (V2EX) • در یک نگاه
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [چهارشنبه ۲ دسامبر ۲۰۲۶](dev-ai-2026-12-02.md)
+### [پنجشنبه ۳ دسامبر ۲۰۲۶](dev-ai-2026-12-03.md)
 
-Ty ۱.۰ • Amazon Ergo • Caveling-۲-Mini • CellGemma
+Post Quantum WireGuard • OpenSSH Post-Quantum Cryptography • Laravel Go • Gemini 4 Live و Gemini 4 Live Translate
 
 ## ساختار
 
@@ -29,6 +29,9 @@ Ty ۱.۰ • Amazon Ergo • Caveling-۲-Mini • CellGemma
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-03](2026-12-03.md) — ایران تهدید به حمله به تأسیسات نفتی منطقه‌ای کرد؛ اخبار فناوری…
+- [dev-ai-2026-12-03](dev-ai-2026-12-03.md) — برنامه‌نویسی و هوش مصنوعی: Post Quantum WireGuard، OpenSSH Post-Quantum Cryptography، Laravel Go
 
 - [2026-12-02](2026-12-02.md) — ایران حملات خود به تنگهٔ هرمز را گسترش می‌دهد؛ در یک نگاه…
 - [dev-ai-2026-12-02](dev-ai-2026-12-02.md) — برنامه‌نویسی و هوش مصنوعی: Ty ۱.۰، Amazon Ergo، Caveling-۲-Mini
