@@ -6,19 +6,19 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [پنجشنبه ۳ دسامبر ۲۰۲۶ (۱۲ آذر ۱۴۰۵)](2026-12-03.md)
+### [جمعه ۴ دسامبر ۲۰۲۶ (۱۳ آذر ۱۴۰۵)](2026-12-04.md)
 
-![تصویر مرتبط با خبر اصلی روز: ایران تهدید به حمله به تأسیسات نفتی منطقه‌ای کرد](images/2026-12-03-Ukraine-has-always-been-a-leader-in-peac.jpg)
+![تصویر مرتبط با خبر اصلی روز: درگیری در تنگهٔ هرمز](images/2026-12-04-Khalig-fars-Persian-Gulf-03.jpg)
 
-*تصویر مرتبط از ویکی‌مدیا — عکس: President Of Ukraine from Україна، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Ukraine_has_always_been_a_leader_in_peacemaking_efforts;_if_Russia_wants_to_end_this_war,_let_it_prove_it_with_actions_-_speech_by_the_President_of_Ukraine_at_the_G20_Summit._(52501968305).jpg)، مجوز CC0*
+*تصویر مرتبط از ویکی‌مدیا — عکس: Mostafameraji، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Khalig-fars-Persian-Gulf_03.jpg)، مجوز CC BY-SA 4.0*
 
-ایران تهدید به حمله به تأسیسات نفتی منطقه‌ای کرد • اخبار فناوری • از جوامع فنی (V2EX) • در یک نگاه
+درگیری در تنگهٔ هرمز • النینو • شیوع ابولا • دونالد ترامپ • فناوری • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [پنجشنبه ۳ دسامبر ۲۰۲۶](dev-ai-2026-12-03.md)
+### [جمعه ۴ دسامبر ۲۰۲۶](dev-ai-2026-12-04.md)
 
-Post Quantum WireGuard • OpenSSH Post-Quantum Cryptography • Laravel Go • Gemini 4 Live و Gemini 4 Live Translate
+NixOS ۲۶.۱۱ • Flux ۳.۱ • Prelude ۹B • Rex
 
 ## ساختار
 
@@ -29,6 +29,9 @@ Post Quantum WireGuard • OpenSSH Post-Quantum Cryptography • Laravel Go • 
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-04](2026-12-04.md) — درگیری در تنگهٔ هرمز؛ النینو…
+- [dev-ai-2026-12-04](dev-ai-2026-12-04.md) — برنامه‌نویسی و هوش مصنوعی: NixOS ۲۶.۱۱، Flux ۳.۱، Prelude ۹B
 
 - [2026-12-03](2026-12-03.md) — ایران تهدید به حمله به تأسیسات نفتی منطقه‌ای کرد؛ اخبار فناوری…
 - [dev-ai-2026-12-03](dev-ai-2026-12-03.md) — برنامه‌نویسی و هوش مصنوعی: Post Quantum WireGuard، OpenSSH Post-Quantum Cryptography، Laravel Go
