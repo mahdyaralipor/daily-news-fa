@@ -6,19 +6,19 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [جمعه ۴ دسامبر ۲۰۲۶ (۱۳ آذر ۱۴۰۵)](2026-12-04.md)
+### [شنبه ۵ دسامبر ۲۰۲۶ (۱۴ آذر ۱۴۰۵)](2026-12-05.md)
 
-![تصویر مرتبط با خبر اصلی روز: درگیری در تنگهٔ هرمز](images/2026-12-04-Khalig-fars-Persian-Gulf-03.jpg)
+![تصویر مرتبط با خبر اصلی روز: ایران شرایط هفت‌گانه برای بازگشایی تنگه هرمز را اعلام کرد](images/2026-12-05-Strait-of-hormuz-full.jpg)
 
-*تصویر مرتبط از ویکی‌مدیا — عکس: Mostafameraji، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Khalig-fars-Persian-Gulf_03.jpg)، مجوز CC BY-SA 4.0*
+*تصویر مرتبط از ویکی‌مدیا — عکس: نامشخص، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Strait_of_hormuz_full.jpg)، مجوز Public domain*
 
-درگیری در تنگهٔ هرمز • النینو • شیوع ابولا • دونالد ترامپ • فناوری • در یک نگاه • از جوامع فنی (V2EX)
+ایران شرایط هفت‌گانه برای بازگشایی تنگه هرمز را اعلام کرد • درگیری‌های پاپوا در اندونزی • انفجار در فرانسه • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [جمعه ۴ دسامبر ۲۰۲۶](dev-ai-2026-12-04.md)
+### [شنبه ۵ دسامبر ۲۰۲۶](dev-ai-2026-12-05.md)
 
-NixOS ۲۶.۱۱ • Flux ۳.۱ • Prelude ۹B • Rex
+OpenAI's matrix multiplication paper • Minimax M4 Benchmarks • Weavon • Nvidia
 
 ## ساختار
 
@@ -29,6 +29,9 @@ NixOS ۲۶.۱۱ • Flux ۳.۱ • Prelude ۹B • Rex
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-05](2026-12-05.md) — ایران شرایط هفت‌گانه برای بازگشایی تنگه هرمز را اعلام کرد؛ درگیری‌های پاپوا در اندونزی…
+- [dev-ai-2026-12-05](dev-ai-2026-12-05.md) — برنامه‌نویسی و هوش مصنوعی: OpenAI's matrix multiplication paper، Minimax M4 Benchmarks، Weavon
 
 - [2026-12-04](2026-12-04.md) — درگیری در تنگهٔ هرمز؛ النینو…
 - [dev-ai-2026-12-04](dev-ai-2026-12-04.md) — برنامه‌نویسی و هوش مصنوعی: NixOS ۲۶.۱۱، Flux ۳.۱، Prelude ۹B
