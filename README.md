@@ -6,19 +6,19 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [شنبه ۵ دسامبر ۲۰۲۶ (۱۴ آذر ۱۴۰۵)](2026-12-05.md)
+### [یکشنبه ۶ دسامبر ۲۰۲۶ (۱۵ آذر ۱۴۰۵)](2026-12-06.md)
 
-![تصویر مرتبط با خبر اصلی روز: ایران شرایط هفت‌گانه برای بازگشایی تنگه هرمز را اعلام کرد](images/2026-12-05-Strait-of-hormuz-full.jpg)
+![تصویر مرتبط با خبر اصلی روز: سقوط جنگندهٔ آمریکایی در تنگهٔ هرمز](images/2026-12-06-Iran-Air-655-Strait-of-hormuz-80.jpg)
 
-*تصویر مرتبط از ویکی‌مدیا — عکس: نامشخص، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Strait_of_hormuz_full.jpg)، مجوز Public domain*
+*تصویر مرتبط از ویکی‌مدیا — عکس: User:Dual Freq، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Iran_Air_655_Strait_of_hormuz_80.jpg)، مجوز CC BY-SA 3.0*
 
-ایران شرایط هفت‌گانه برای بازگشایی تنگه هرمز را اعلام کرد • درگیری‌های پاپوا در اندونزی • انفجار در فرانسه • در یک نگاه • از جوامع فنی (V2EX)
+سقوط جنگندهٔ آمریکایی در تنگهٔ هرمز • موشک‌های کروز روسیه به خاک لهستان وارد شدند • آتش‌سوزی در تونل بزرگراه در چین • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [شنبه ۵ دسامبر ۲۰۲۶](dev-ai-2026-12-05.md)
+### [یکشنبه ۶ دسامبر ۲۰۲۶](dev-ai-2026-12-06.md)
 
-OpenAI's matrix multiplication paper • Minimax M4 Benchmarks • Weavon • Nvidia
+Mistral Vibe • OpenBridge • Pond • آنتروپیک
 
 ## ساختار
 
@@ -29,6 +29,9 @@ OpenAI's matrix multiplication paper • Minimax M4 Benchmarks • Weavon • Nv
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-06](2026-12-06.md) — سقوط جنگندهٔ آمریکایی در تنگهٔ هرمز؛ موشک‌های کروز روسیه به خاک لهستان وارد شدند…
+- [dev-ai-2026-12-06](dev-ai-2026-12-06.md) — برنامه‌نویسی و هوش مصنوعی: Mistral Vibe، OpenBridge، Pond
 
 - [2026-12-05](2026-12-05.md) — ایران شرایط هفت‌گانه برای بازگشایی تنگه هرمز را اعلام کرد؛ درگیری‌های پاپوا در اندونزی…
 - [dev-ai-2026-12-05](dev-ai-2026-12-05.md) — برنامه‌نویسی و هوش مصنوعی: OpenAI's matrix multiplication paper، Minimax M4 Benchmarks، Weavon
