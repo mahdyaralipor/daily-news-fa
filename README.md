@@ -6,19 +6,19 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [یکشنبه ۶ دسامبر ۲۰۲۶ (۱۵ آذر ۱۴۰۵)](2026-12-06.md)
+### [دوشنبه ۷ دسامبر ۲۰۲۶ (۱۶ آذر ۱۴۰۵)](2026-12-07.md)
 
-![تصویر مرتبط با خبر اصلی روز: سقوط جنگندهٔ آمریکایی در تنگهٔ هرمز](images/2026-12-06-Iran-Air-655-Strait-of-hormuz-80.jpg)
+![تصویر مرتبط با خبر اصلی روز: تشکیل دولت جدید در اسرائیل](images/2026-12-07-Flickr-Government-Press-Office-GPO-IDF-A.jpg)
 
-*تصویر مرتبط از ویکی‌مدیا — عکس: User:Dual Freq، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Iran_Air_655_Strait_of_hormuz_80.jpg)، مجوز CC BY-SA 3.0*
+*تصویر مرتبط از ویکی‌مدیا — عکس: Nati Harnik، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_IDF_AIRCRAFT_SQUADRON_FLY_IN_FORMATION.jpg)، مجوز CC BY-SA 3.0*
 
-سقوط جنگندهٔ آمریکایی در تنگهٔ هرمز • موشک‌های کروز روسیه به خاک لهستان وارد شدند • آتش‌سوزی در تونل بزرگراه در چین • در یک نگاه • از جوامع فنی (V2EX)
+تشکیل دولت جدید در اسرائیل • بروز شیوع ابولا در جمهوری دموکراتیک کنگو • آزمایش موشکی چین • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [یکشنبه ۶ دسامبر ۲۰۲۶](dev-ai-2026-12-06.md)
+### [دوشنبه ۷ دسامبر ۲۰۲۶](dev-ai-2026-12-07.md)
 
-Mistral Vibe • OpenBridge • Pond • آنتروپیک
+Mirage • OpenAI's CFO • Mt. Gox • NSA
 
 ## ساختار
 
@@ -29,6 +29,9 @@ Mistral Vibe • OpenBridge • Pond • آنتروپیک
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-07](2026-12-07.md) — تشکیل دولت جدید در اسرائیل؛ بروز شیوع ابولا در جمهوری دموکراتیک کنگو…
+- [dev-ai-2026-12-07](dev-ai-2026-12-07.md) — برنامه‌نویسی و هوش مصنوعی: Mirage، OpenAI's CFO، Mt. Gox
 
 - [2026-12-06](2026-12-06.md) — سقوط جنگندهٔ آمریکایی در تنگهٔ هرمز؛ موشک‌های کروز روسیه به خاک لهستان وارد شدند…
 - [dev-ai-2026-12-06](dev-ai-2026-12-06.md) — برنامه‌نویسی و هوش مصنوعی: Mistral Vibe، OpenBridge، Pond
