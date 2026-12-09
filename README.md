@@ -6,19 +6,19 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [دوشنبه ۷ دسامبر ۲۰۲۶ (۱۶ آذر ۱۴۰۵)](2026-12-07.md)
+### [سه‌شنبه ۸ دسامبر ۲۰۲۶ (۱۷ آذر ۱۴۰۵)](2026-12-08.md)
 
-![تصویر مرتبط با خبر اصلی روز: تشکیل دولت جدید در اسرائیل](images/2026-12-07-Flickr-Government-Press-Office-GPO-IDF-A.jpg)
+![تصویر مرتبط با خبر اصلی روز: ایران تنگهٔ هرمز را در دو روز باز خواهد کرد](images/2026-12-08-Strait-of-hormuz-full.jpg)
 
-*تصویر مرتبط از ویکی‌مدیا — عکس: Nati Harnik، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_IDF_AIRCRAFT_SQUADRON_FLY_IN_FORMATION.jpg)، مجوز CC BY-SA 3.0*
+*تصویر مرتبط از ویکی‌مدیا — عکس: نامشخص، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Strait_of_hormuz_full.jpg)، مجوز Public domain*
 
-تشکیل دولت جدید در اسرائیل • بروز شیوع ابولا در جمهوری دموکراتیک کنگو • آزمایش موشکی چین • در یک نگاه • از جوامع فنی (V2EX)
+ایران تنگهٔ هرمز را در دو روز باز خواهد کرد • حمله به tanker در خلیج عمان • درگیری در نیجریه • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [دوشنبه ۷ دسامبر ۲۰۲۶](dev-ai-2026-12-07.md)
+### [سه‌شنبه ۸ دسامبر ۲۰۲۶](dev-ai-2026-12-08.md)
 
-Mirage • OpenAI's CFO • Mt. Gox • NSA
+Cohere Transcribe ۲ • Alpöge • Nvidia • GitHub
 
 ## ساختار
 
@@ -29,6 +29,9 @@ Mirage • OpenAI's CFO • Mt. Gox • NSA
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-08](2026-12-08.md) — ایران تنگهٔ هرمز را در دو روز باز خواهد کرد؛ حمله به tanker در خلیج عمان…
+- [dev-ai-2026-12-08](dev-ai-2026-12-08.md) — برنامه‌نویسی و هوش مصنوعی: Cohere Transcribe ۲، Alpöge، Nvidia
 
 - [2026-12-07](2026-12-07.md) — تشکیل دولت جدید در اسرائیل؛ بروز شیوع ابولا در جمهوری دموکراتیک کنگو…
 - [dev-ai-2026-12-07](dev-ai-2026-12-07.md) — برنامه‌نویسی و هوش مصنوعی: Mirage، OpenAI's CFO، Mt. Gox
