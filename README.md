@@ -6,19 +6,19 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [سه‌شنبه ۸ دسامبر ۲۰۲۶ (۱۷ آذر ۱۴۰۵)](2026-12-08.md)
+### [چهارشنبه ۹ دسامبر ۲۰۲۶ (۱۸ آذر ۱۴۰۵)](2026-12-09.md)
 
-![تصویر مرتبط با خبر اصلی روز: ایران تنگهٔ هرمز را در دو روز باز خواهد کرد](images/2026-12-08-Strait-of-hormuz-full.jpg)
+![تصویر مرتبط با خبر اصلی روز: حملات به نفت‌کش‌ها در تنگهٔ هرمز](images/2026-12-09-Khalig-fars-Persian-Gulf-03.jpg)
 
-*تصویر مرتبط از ویکی‌مدیا — عکس: نامشخص، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Strait_of_hormuz_full.jpg)، مجوز Public domain*
+*تصویر مرتبط از ویکی‌مدیا — عکس: Mostafameraji، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Khalig-fars-Persian-Gulf_03.jpg)، مجوز CC BY-SA 4.0*
 
-ایران تنگهٔ هرمز را در دو روز باز خواهد کرد • حمله به tanker در خلیج عمان • درگیری در نیجریه • در یک نگاه • از جوامع فنی (V2EX)
+حملات به نفت‌کش‌ها در تنگهٔ هرمز • افزایش قیمت سوخت هواپیما • انتخابات در آلمان • اوضاع بهداشت در کنگو • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [سه‌شنبه ۸ دسامبر ۲۰۲۶](dev-ai-2026-12-08.md)
+### [چهارشنبه ۹ دسامبر ۲۰۲۶](dev-ai-2026-12-09.md)
 
-Cohere Transcribe ۲ • Alpöge • Nvidia • GitHub
+Nano Banana ۳ • Muse Ember ۱.۱ • Copilot Fusion • آپدیت قیمت R۲ در ۲۰۲۷
 
 ## ساختار
 
@@ -29,6 +29,9 @@ Cohere Transcribe ۲ • Alpöge • Nvidia • GitHub
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-09](2026-12-09.md) — حملات به نفت‌کش‌ها در تنگهٔ هرمز؛ افزایش قیمت سوخت هواپیما…
+- [dev-ai-2026-12-09](dev-ai-2026-12-09.md) — برنامه‌نویسی و هوش مصنوعی: Nano Banana ۳، Muse Ember ۱.۱، Copilot Fusion
 
 - [2026-12-08](2026-12-08.md) — ایران تنگهٔ هرمز را در دو روز باز خواهد کرد؛ حمله به tanker در خلیج عمان…
 - [dev-ai-2026-12-08](dev-ai-2026-12-08.md) — برنامه‌نویسی و هوش مصنوعی: Cohere Transcribe ۲، Alpöge، Nvidia
