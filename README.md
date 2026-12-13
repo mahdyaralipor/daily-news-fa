@@ -6,15 +6,19 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [جمعه ۱۱ دسامبر ۲۰۲۶ (۲۰ آذر ۱۴۰۵)](2026-12-11.md)
+### [شنبه ۱۲ دسامبر ۲۰۲۶ (۲۱ آذر ۱۴۰۵)](2026-12-12.md)
 
-گادی آیزنکوت نخست‌وزیر جدید اسرائیل شد • तनکر در تنگه هرمز هدف یک پرتابه ناشناس قرار گرفت • در یک نگاه • از جوامع فنی (V2EX)
+![تصویر مرتبط با خبر اصلی روز: گادی آیزنکوت نخست وزیر جدید اسرائیل شد](images/2026-12-12-Flickr-Government-Press-Office-GPO-Soldi.jpg)
+
+*تصویر مرتبط از ویکی‌مدیا — عکس: David Rubinger، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Soldiers_Shower_Near_Eilat.jpg)، مجوز CC BY-SA 3.0*
+
+گادی آیزنکوت نخست وزیر جدید اسرائیل شد • واکسن ابولا در کنگو • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [جمعه ۱۱ دسامبر ۲۰۲۶](dev-ai-2026-12-11.md)
+### [شنبه ۱۲ دسامبر ۲۰۲۶](dev-ai-2026-12-12.md)
 
-ZAYA1.5-8B-Diffusion • Dexter-1-0.8B • Gemini Transcribe 1 • GitLab
+GPT-6.3 Astra • Cosmopolitan v5.0 • Crush v1.0 • IBM
 
 ## ساختار
 
@@ -25,6 +29,9 @@ ZAYA1.5-8B-Diffusion • Dexter-1-0.8B • Gemini Transcribe 1 • GitLab
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-12](2026-12-12.md) — گادی آیزنکوت نخست وزیر جدید اسرائیل شد؛ واکسن ابولا در کنگو…
+- [dev-ai-2026-12-12](dev-ai-2026-12-12.md) — برنامه‌نویسی و هوش مصنوعی: GPT-6.3 Astra، Cosmopolitan v5.0، Crush v1.0
 
 - [2026-12-11](2026-12-11.md) — گادی آیزنکوت نخست‌وزیر جدید اسرائیل شد؛ तनکر در تنگه هرمز هدف یک پرتابه ناشناس قرار گرفت…
 - [dev-ai-2026-12-11](dev-ai-2026-12-11.md) — برنامه‌نویسی و هوش مصنوعی: ZAYA1.5-8B-Diffusion، Dexter-1-0.8B، Gemini Transcribe 1
