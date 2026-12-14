@@ -6,19 +6,19 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [شنبه ۱۲ دسامبر ۲۰۲۶ (۲۱ آذر ۱۴۰۵)](2026-12-12.md)
+### [یکشنبه ۱۳ دسامبر ۲۰۲۶ (۲۲ آذر ۱۴۰۵)](2026-12-13.md)
 
-![تصویر مرتبط با خبر اصلی روز: گادی آیزنکوت نخست وزیر جدید اسرائیل شد](images/2026-12-12-Flickr-Government-Press-Office-GPO-Soldi.jpg)
+![تصویر مرتبط با خبر اصلی روز: تحریم نفت ایران](images/2026-12-13-Tedpix.jpg)
 
-*تصویر مرتبط از ویکی‌مدیا — عکس: David Rubinger، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Soldiers_Shower_Near_Eilat.jpg)، مجوز CC BY-SA 3.0*
+*تصویر مرتبط از ویکی‌مدیا — عکس: SSZ، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Tedpix.jpg)، مجوز CC BY-SA 3.0*
 
-گادی آیزنکوت نخست وزیر جدید اسرائیل شد • واکسن ابولا در کنگو • در یک نگاه • از جوامع فنی (V2EX)
+تحریم نفت ایران • انفجار در صربستان • بودجه دفاعی ژاپن • تحریم‌های ایران • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [شنبه ۱۲ دسامبر ۲۰۲۶](dev-ai-2026-12-12.md)
+### [یکشنبه ۱۳ دسامبر ۲۰۲۶](dev-ai-2026-12-13.md)
 
-GPT-6.3 Astra • Cosmopolitan v5.0 • Crush v1.0 • IBM
+GPT-6.3 Astra • Frontier model • Schanuel's conjecture • OpenAI
 
 ## ساختار
 
@@ -29,6 +29,9 @@ GPT-6.3 Astra • Cosmopolitan v5.0 • Crush v1.0 • IBM
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-13](2026-12-13.md) — تحریم نفت ایران؛ انفجار در صربستان…
+- [dev-ai-2026-12-13](dev-ai-2026-12-13.md) — برنامه‌نویسی و هوش مصنوعی: GPT-6.3 Astra، Frontier model، Schanuel's conjecture
 
 - [2026-12-12](2026-12-12.md) — گادی آیزنکوت نخست وزیر جدید اسرائیل شد؛ واکسن ابولا در کنگو…
 - [dev-ai-2026-12-12](dev-ai-2026-12-12.md) — برنامه‌نویسی و هوش مصنوعی: GPT-6.3 Astra، Cosmopolitan v5.0، Crush v1.0
