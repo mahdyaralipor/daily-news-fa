@@ -6,19 +6,15 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [یکشنبه ۱۳ دسامبر ۲۰۲۶ (۲۲ آذر ۱۴۰۵)](2026-12-13.md)
+### [دوشنبه ۱۴ دسامبر ۲۰۲۶ (۲۳ آذر ۱۴۰۵)](2026-12-14.md)
 
-![تصویر مرتبط با خبر اصلی روز: تحریم نفت ایران](images/2026-12-13-Tedpix.jpg)
-
-*تصویر مرتبط از ویکی‌مدیا — عکس: SSZ، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Tedpix.jpg)، مجوز CC BY-SA 3.0*
-
-تحریم نفت ایران • انفجار در صربستان • بودجه دفاعی ژاپن • تحریم‌های ایران • در یک نگاه • از جوامع فنی (V2EX)
+انفجار در تنگهٔ هرمز • توافق تجاری کانادا و هند • انفجار در یک کارخانهٔ مواد منفجره در صربستان • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [یکشنبه ۱۳ دسامبر ۲۰۲۶](dev-ai-2026-12-13.md)
+### [دوشنبه ۱۴ دسامبر ۲۰۲۶](dev-ai-2026-12-14.md)
 
-GPT-6.3 Astra • Frontier model • Schanuel's conjecture • OpenAI
+Linux برای M۴ Macs با Vulkan ۱.۴ • Deterministic BitTorrent Infohashes برای Open-Weight Models • Memory safe C و C++ • Global Azure Outage
 
 ## ساختار
 
@@ -29,6 +25,9 @@ GPT-6.3 Astra • Frontier model • Schanuel's conjecture • OpenAI
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-14](2026-12-14.md) — انفجار در تنگهٔ هرمز؛ توافق تجاری کانادا و هند…
+- [dev-ai-2026-12-14](dev-ai-2026-12-14.md) — برنامه‌نویسی و هوش مصنوعی: Linux برای M۴ Macs با Vulkan ۱.۴، Deterministic BitTorrent Infohashes برای Open-Weight Models، Memory safe C و C++
 
 - [2026-12-13](2026-12-13.md) — تحریم نفت ایران؛ انفجار در صربستان…
 - [dev-ai-2026-12-13](dev-ai-2026-12-13.md) — برنامه‌نویسی و هوش مصنوعی: GPT-6.3 Astra، Frontier model، Schanuel's conjecture
