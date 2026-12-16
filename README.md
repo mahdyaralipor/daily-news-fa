@@ -6,15 +6,19 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [دوشنبه ۱۴ دسامبر ۲۰۲۶ (۲۳ آذر ۱۴۰۵)](2026-12-14.md)
+### [سه‌شنبه ۱۵ دسامبر ۲۰۲۶ (۲۴ آذر ۱۴۰۵)](2026-12-15.md)
 
-انفجار در تنگهٔ هرمز • توافق تجاری کانادا و هند • انفجار در یک کارخانهٔ مواد منفجره در صربستان • در یک نگاه • از جوامع فنی (V2EX)
+![تصویر مرتبط با خبر اصلی روز: ایران ادعا می‌کند به یک مرکز ارتباطی هواپیماهای بدون سرنشین آمریکا در کویت حمله کرده است](images/2026-12-15-US-RQ-4A-hit-by-Iranian-missile.jpg)
+
+*تصویر مرتبط از ویکی‌مدیا — عکس: U.S. Central Command, U.S. DoD، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:US_RQ-4A_hit_by_Iranian_missile.jpg)، مجوز Public domain*
+
+ایران ادعا می‌کند به یک مرکز ارتباطی هواپیماهای بدون سرنشین آمریکا در کویت حمله کرده است • زمین‌لرزه در چین • انفجار در یک کارخانهٔ تولید مواد منفجره در صربستان • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [دوشنبه ۱۴ دسامبر ۲۰۲۶](dev-ai-2026-12-14.md)
+### [سه‌شنبه ۱۵ دسامبر ۲۰۲۶](dev-ai-2026-12-15.md)
 
-Linux برای M۴ Macs با Vulkan ۱.۴ • Deterministic BitTorrent Infohashes برای Open-Weight Models • Memory safe C و C++ • Global Azure Outage
+Skydive • Gemini Agent • Grad • Microsoft و WinUI
 
 ## ساختار
 
@@ -25,6 +29,9 @@ Linux برای M۴ Macs با Vulkan ۱.۴ • Deterministic BitTorrent Infohashe
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-15](2026-12-15.md) — ایران ادعا می‌کند به یک مرکز ارتباطی هواپیماهای بدون سرنشین آمریکا در کویت حمله کرده است؛ زمین‌لرزه در چین…
+- [dev-ai-2026-12-15](dev-ai-2026-12-15.md) — برنامه‌نویسی و هوش مصنوعی: Skydive، Gemini Agent، Grad
 
 - [2026-12-14](2026-12-14.md) — انفجار در تنگهٔ هرمز؛ توافق تجاری کانادا و هند…
 - [dev-ai-2026-12-14](dev-ai-2026-12-14.md) — برنامه‌نویسی و هوش مصنوعی: Linux برای M۴ Macs با Vulkan ۱.۴، Deterministic BitTorrent Infohashes برای Open-Weight Models، Memory safe C و C++
