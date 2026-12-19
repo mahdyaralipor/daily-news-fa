@@ -6,15 +6,19 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [پنجشنبه ۱۷ دسامبر ۲۰۲۶ (۲۶ آذر ۱۴۰۵)](2026-12-17.md)
+### [جمعه ۱۸ دسامبر ۲۰۲۶ (۲۷ آذر ۱۴۰۵)](2026-12-18.md)
 
-ایران دستور داده نیروهایش تحریم دریایی آمریکا را بشکنند • قحطی و جنگ در سودان • قیمت نفت به پایین‌ترین سطح چهار ماهه رسید • در یک نگاه • از جوامع فنی (V2EX)
+![تصویر مرتبط با خبر اصلی روز: ایران حداقل هشت نفت‌کش را در یک روز هدف قرار داد](images/2026-12-18-Secretary-Pompeo-Delivers-Remarks-to-the.jpg)
+
+*تصویر مرتبط از ویکی‌مدیا — عکس: U.S. Department of State from United States، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Secretary_Pompeo_Delivers_Remarks_to_the_Media_(48056990437).jpg)، مجوز Public domain*
+
+ایران حداقل هشت نفت‌کش را در یک روز هدف قرار داد • بانک مرکزی اروپا نرخ بهره را افزایش داد • Nicolás Maduro در دادگاه فدرال منهتن ظاهر شد • معاون اول رئیس‌جمهور فیلیپین از کار برکنار شد • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [پنجشنبه ۱۷ دسامبر ۲۰۲۶](dev-ai-2026-12-17.md)
+### [جمعه ۱۸ دسامبر ۲۰۲۶](dev-ai-2026-12-18.md)
 
-Muse Ember ۱.۱ • Gemini Live ۱ و Gemini Live Duplex ۱ • Xorg-Server ۲۶.۱.۰ • Canada's Bill C-۲۲
+Mistral ۵ Flash و Nano • Go ۱.۲۸ Release Candidate • Node.js ۲۶.۱۵.۱ • Google
 
 ## ساختار
 
@@ -25,6 +29,9 @@ Muse Ember ۱.۱ • Gemini Live ۱ و Gemini Live Duplex ۱ • Xorg-Server ۲�
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-18](2026-12-18.md) — ایران حداقل هشت نفت‌کش را در یک روز هدف قرار داد؛ بانک مرکزی اروپا نرخ بهره را افزایش داد…
+- [dev-ai-2026-12-18](dev-ai-2026-12-18.md) — برنامه‌نویسی و هوش مصنوعی: Mistral ۵ Flash و Nano، Go ۱.۲۸ Release Candidate، Node.js ۲۶.۱۵.۱
 
 - [2026-12-17](2026-12-17.md) — ایران دستور داده نیروهایش تحریم دریایی آمریکا را بشکنند؛ قحطی و جنگ در سودان…
 - [dev-ai-2026-12-17](dev-ai-2026-12-17.md) — برنامه‌نویسی و هوش مصنوعی: Muse Ember ۱.۱، Gemini Live ۱ و Gemini Live Duplex ۱، Xorg-Server ۲۶.۱.۰
