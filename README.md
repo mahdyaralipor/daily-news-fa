@@ -6,19 +6,15 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [جمعه ۱۸ دسامبر ۲۰۲۶ (۲۷ آذر ۱۴۰۵)](2026-12-18.md)
+### [شنبه ۱۹ دسامبر ۲۰۲۶ (۲۸ آذر ۱۴۰۵)](2026-12-19.md)
 
-![تصویر مرتبط با خبر اصلی روز: ایران حداقل هشت نفت‌کش را در یک روز هدف قرار داد](images/2026-12-18-Secretary-Pompeo-Delivers-Remarks-to-the.jpg)
-
-*تصویر مرتبط از ویکی‌مدیا — عکس: U.S. Department of State from United States، [منبع در ویکیمدیا](https://commons.wikimedia.org/wiki/File:Secretary_Pompeo_Delivers_Remarks_to_the_Media_(48056990437).jpg)، مجوز Public domain*
-
-ایران حداقل هشت نفت‌کش را در یک روز هدف قرار داد • بانک مرکزی اروپا نرخ بهره را افزایش داد • Nicolás Maduro در دادگاه فدرال منهتن ظاهر شد • معاون اول رئیس‌جمهور فیلیپین از کار برکنار شد • در یک نگاه • از جوامع فنی (V2EX)
+حملات به کشتی‌ها در تنگهٔ هرمز • نشست برلین برای پایان جنگ • خبرهای اقتصادی • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [جمعه ۱۸ دسامبر ۲۰۲۶](dev-ai-2026-12-18.md)
+### [شنبه ۱۹ دسامبر ۲۰۲۶](dev-ai-2026-12-19.md)
 
-Mistral ۵ Flash و Nano • Go ۱.۲۸ Release Candidate • Node.js ۲۶.۱۵.۱ • Google
+Muse Glimmer ۱.۵ • Gemini Helium • Immich v۴.۰ • Anthropic
 
 ## ساختار
 
@@ -29,6 +25,9 @@ Mistral ۵ Flash و Nano • Go ۱.۲۸ Release Candidate • Node.js ۲۶.۱۵.
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-19](2026-12-19.md) — حملات به کشتی‌ها در تنگهٔ هرمز؛ نشست برلین برای پایان جنگ…
+- [dev-ai-2026-12-19](dev-ai-2026-12-19.md) — برنامه‌نویسی و هوش مصنوعی: Muse Glimmer ۱.۵، Gemini Helium، Immich v۴.۰
 
 - [2026-12-18](2026-12-18.md) — ایران حداقل هشت نفت‌کش را در یک روز هدف قرار داد؛ بانک مرکزی اروپا نرخ بهره را افزایش داد…
 - [dev-ai-2026-12-18](dev-ai-2026-12-18.md) — برنامه‌نویسی و هوش مصنوعی: Mistral ۵ Flash و Nano، Go ۱.۲۸ Release Candidate، Node.js ۲۶.۱۵.۱
