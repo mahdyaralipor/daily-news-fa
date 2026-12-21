@@ -6,15 +6,15 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [شنبه ۱۹ دسامبر ۲۰۲۶ (۲۸ آذر ۱۴۰۵)](2026-12-19.md)
+### [یکشنبه ۲۰ دسامبر ۲۰۲۶ (۲۹ آذر ۱۴۰۵)](2026-12-20.md)
 
-حملات به کشتی‌ها در تنگهٔ هرمز • نشست برلین برای پایان جنگ • خبرهای اقتصادی • در یک نگاه • از جوامع فنی (V2EX)
+حملات ایران به کشتی‌ها • بروز شیوع ابولا در کنگو • زمین‌لرزه در ژاپن • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [شنبه ۱۹ دسامبر ۲۰۲۶](dev-ai-2026-12-19.md)
+### [یکشنبه ۲۰ دسامبر ۲۰۲۶](dev-ai-2026-12-20.md)
 
-Muse Glimmer ۱.۵ • Gemini Helium • Immich v۴.۰ • Anthropic
+Anthropic • MIT + NO CLAUDE License (MITNC-1.0) • Google DeepMind AI safety researcher • LinkedIn
 
 ## ساختار
 
@@ -25,6 +25,9 @@ Muse Glimmer ۱.۵ • Gemini Helium • Immich v۴.۰ • Anthropic
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-20](2026-12-20.md) — حملات ایران به کشتی‌ها؛ بروز شیوع ابولا در کنگو…
+- [dev-ai-2026-12-20](dev-ai-2026-12-20.md) — برنامه‌نویسی و هوش مصنوعی: Anthropic، MIT + NO CLAUDE License (MITNC-1.0)، Google DeepMind AI safety researcher
 
 - [2026-12-19](2026-12-19.md) — حملات به کشتی‌ها در تنگهٔ هرمز؛ نشست برلین برای پایان جنگ…
 - [dev-ai-2026-12-19](dev-ai-2026-12-19.md) — برنامه‌نویسی و هوش مصنوعی: Muse Glimmer ۱.۵، Gemini Helium، Immich v۴.۰
