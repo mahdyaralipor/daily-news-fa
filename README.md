@@ -6,15 +6,15 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [یکشنبه ۲۰ دسامبر ۲۰۲۶ (۲۹ آذر ۱۴۰۵)](2026-12-20.md)
+### [دوشنبه ۲۱ دسامبر ۲۰۲۶ (۳۰ آذر ۱۴۰۵)](2026-12-21.md)
 
-حملات ایران به کشتی‌ها • بروز شیوع ابولا در کنگو • زمین‌لرزه در ژاپن • در یک نگاه • از جوامع فنی (V2EX)
+حملات به تانکرها در خلیج فارس • زمین‌لرزه در ژاپن • سیل در اکوادور • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [یکشنبه ۲۰ دسامبر ۲۰۲۶](dev-ai-2026-12-20.md)
+### [دوشنبه ۲۱ دسامبر ۲۰۲۶](dev-ai-2026-12-21.md)
 
-Anthropic • MIT + NO CLAUDE License (MITNC-1.0) • Google DeepMind AI safety researcher • LinkedIn
+Mixture-of-Loops Transformer • Iskierka • ۳FS • Luxir
 
 ## ساختار
 
@@ -25,6 +25,9 @@ Anthropic • MIT + NO CLAUDE License (MITNC-1.0) • Google DeepMind AI safety 
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-21](2026-12-21.md) — حملات به تانکرها در خلیج فارس؛ زمین‌لرزه در ژاپن…
+- [dev-ai-2026-12-21](dev-ai-2026-12-21.md) — برنامه‌نویسی و هوش مصنوعی: Mixture-of-Loops Transformer، Iskierka، ۳FS
 
 - [2026-12-20](2026-12-20.md) — حملات ایران به کشتی‌ها؛ بروز شیوع ابولا در کنگو…
 - [dev-ai-2026-12-20](dev-ai-2026-12-20.md) — برنامه‌نویسی و هوش مصنوعی: Anthropic، MIT + NO CLAUDE License (MITNC-1.0)، Google DeepMind AI safety researcher
