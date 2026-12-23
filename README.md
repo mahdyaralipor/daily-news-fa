@@ -6,15 +6,15 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [دوشنبه ۲۱ دسامبر ۲۰۲۶ (۳۰ آذر ۱۴۰۵)](2026-12-21.md)
+### [سه‌شنبه ۲۲ دسامبر ۲۰۲۶ (۱ دی ۱۴۰۵)](2026-12-22.md)
 
-حملات به تانکرها در خلیج فارس • زمین‌لرزه در ژاپن • سیل در اکوادور • در یک نگاه • از جوامع فنی (V2EX)
+ایران و تهدید به شکستن تحریم‌های آمریکا • بروزرسانی‌های امنیتی ژاپن • بحران بهداشت در کنگو • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [دوشنبه ۲۱ دسامبر ۲۰۲۶](dev-ai-2026-12-21.md)
+### [سه‌شنبه ۲۲ دسامبر ۲۰۲۶](dev-ai-2026-12-22.md)
 
-Mixture-of-Loops Transformer • Iskierka • ۳FS • Luxir
+Opus ۵.۶ و Sonnet ۵.۶ • GNM – Google's new open-source ۳D digital human head engine • Git ۲.۹۸ • Nvidia و SpaceXSI
 
 ## ساختار
 
@@ -25,6 +25,9 @@ Mixture-of-Loops Transformer • Iskierka • ۳FS • Luxir
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-22](2026-12-22.md) — ایران و تهدید به شکستن تحریم‌های آمریکا؛ بروزرسانی‌های امنیتی ژاپن…
+- [dev-ai-2026-12-22](dev-ai-2026-12-22.md) — برنامه‌نویسی و هوش مصنوعی: Opus ۵.۶ و Sonnet ۵.۶، GNM – Google's new open-source ۳D digital human head engine، Git ۲.۹۸
 
 - [2026-12-21](2026-12-21.md) — حملات به تانکرها در خلیج فارس؛ زمین‌لرزه در ژاپن…
 - [dev-ai-2026-12-21](dev-ai-2026-12-21.md) — برنامه‌نویسی و هوش مصنوعی: Mixture-of-Loops Transformer، Iskierka، ۳FS
