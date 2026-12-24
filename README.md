@@ -6,15 +6,15 @@ Every day, the previous day's top news in Persian, with sources.
 
 ## آخرین خبرها | Latest
 
-### [سه‌شنبه ۲۲ دسامبر ۲۰۲۶ (۱ دی ۱۴۰۵)](2026-12-22.md)
+### [چهارشنبه ۲۳ دسامبر ۲۰۲۶ (۲ دی ۱۴۰۵)](2026-12-23.md)
 
-ایران و تهدید به شکستن تحریم‌های آمریکا • بروزرسانی‌های امنیتی ژاپن • بحران بهداشت در کنگو • در یک نگاه • از جوامع فنی (V2EX)
+ایران موشک به سایت پاتریوت آمریکا در کویت شلیک کرد • زمین‌لرزه در پرو جان بسیاری گرفت • انفجار در یک کارخانه مواد منفجره در صربستان • تهدیدهای ایران در برابر آمریکا • در یک نگاه • از جوامع فنی (V2EX)
 
 ## برنامه‌نویسی و هوش مصنوعی | Dev & AI
 
-### [سه‌شنبه ۲۲ دسامبر ۲۰۲۶](dev-ai-2026-12-22.md)
+### [چهارشنبه ۲۳ دسامبر ۲۰۲۶](dev-ai-2026-12-23.md)
 
-Opus ۵.۶ و Sonnet ۵.۶ • GNM – Google's new open-source ۳D digital human head engine • Git ۲.۹۸ • Nvidia و SpaceXSI
+VioletOS • Forgejo • Anthropic's Crypto-Notes • Blood programming language
 
 ## ساختار
 
@@ -25,6 +25,9 @@ Opus ۵.۶ و Sonnet ۵.۶ • GNM – Google's new open-source ۳D digital huma
 - تصاویر خبر اصلی در `images/`
 
 ## فهرست — دسامبر ۲۰۲۶
+
+- [2026-12-23](2026-12-23.md) — ایران موشک به سایت پاتریوت آمریکا در کویت شلیک کرد؛ زمین‌لرزه در پرو جان بسیاری گرفت…
+- [dev-ai-2026-12-23](dev-ai-2026-12-23.md) — برنامه‌نویسی و هوش مصنوعی: VioletOS، Forgejo، Anthropic's Crypto-Notes
 
 - [2026-12-22](2026-12-22.md) — ایران و تهدید به شکستن تحریم‌های آمریکا؛ بروزرسانی‌های امنیتی ژاپن…
 - [dev-ai-2026-12-22](dev-ai-2026-12-22.md) — برنامه‌نویسی و هوش مصنوعی: Opus ۵.۶ و Sonnet ۵.۶، GNM – Google's new open-source ۳D digital human head engine، Git ۲.۹۸
